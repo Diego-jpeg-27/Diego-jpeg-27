@@ -2,39 +2,48 @@
 
 ## Doing
 
-### AWS Cloud Practitioner
 <table>
   <tr>
-    <td align="center" style="padding: 0 20px;">
-      <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner" target="_blank">
+    <td align="center" valign="top" style="padding: 50 10px;">
+      <a href="" target="_blank">
+      </a>
+      <br>
+      <strong>Microsoft Power BI  <br> Para Business Intelligence e Data Science</strong>
+      <br>
+      <em></em>
+      <br>
+    </td>
+  </tr>
+</table>
+
+
+## Done
+
+<div align="left" style="margin-top: 20px;">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="50" alt="amazonwebservices logo" />
+</div>
+
+<table>
+  <tr>
+    <td align="center" valign="top" style="padding: 0 20px;">
+      <a href="https://www.credly.com/badges/7380f8e8-be5b-4e29-bd70-d297cb22f885/public_url" target="_blank">
         <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="200" alt="AWS Certified Cloud Practitioner">
       </a>
       <br>
       <strong>AWS Certified Cloud Practitioner</strong>
       <br>
-      <em>Em andamento</em>
-    </td>
-  </tr>
-</table>
-
-## Done
-
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="50" alt="amazonwebservices logo"  />
-</div>
-
-<table>
-  <tr>
-    <td align="center" style="padding: 0 20px;">
+ <td>
+    <td align="center" valign="top" style="padding: 0 20px;">
       <a href="https://www.credly.com/badges/ebfd25f6-ec5e-4b09-ae43-d8871b172622/public_url" target="_blank">
         <img src="https://images.credly.com/images/44e2c252-5d19-4574-9646-005f7225bf53/image.png" width="200" alt="AWS re/Start Graduate">
       </a>
       <br>
-      <strong>AWS re/Start Graduate</strong>
-    </td>
+      <strong>AWS Re/Start Graduate</strong>
+      <br>
   </tr>
 </table>
+
+
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="50" alt="googlecloud logo"  />
